@@ -1,0 +1,13 @@
+# Environment and secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model / cache folders
+.cache/
+huggingface/
+
+# SQLite DB (optional, to keep it local)
+news_agent.db
